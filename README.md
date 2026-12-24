@@ -1,9 +1,20 @@
-<h1><strong>Hi, I’m @TheCookering </strong></h1>
-<hr>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Nunito&weight=800&size=29&duration=2700&pause=250&color=FF0000&width=435&lines=Hi!+I+am+TheCookering!;Here+are+some+things+I+made!)](https://git.io/typing-svg)
+
+# **First of all, I am good in...**
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,java,wasm,python)](https://skillicons.dev)
+
 <h3>Crap I Made Right Now.</h3>
 
+**Independent Projects**
+
 - [**EaglercraftNOA**](https://eaglernoa.github.io)
-- [**Iproxy Agent Exploit**](https://discord.gg/XhmxdptCm2)
+  - [**EaglercraftNOA Discord**](https://discord.gg/FuPQzWknnG)
+- [**iProxy**](https://jingley.s3.us-east-2.amazonaws.com/index.html)
+  - [**iProxy Discord**](https://discord.gg/XhmxdptCm2)
+  
+# **Mellow Workshop Projects**
+
 - [**IP Logger**](https://yubzs.github.io/ip-logger)
 - [**WebScreens**](https://yubzs.github.io/webscreens)
 - [**Username Generator**](https://yubzs.github.io/user-gen)
