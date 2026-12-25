@@ -26,4 +26,15 @@
 - Song Hunter; Song Finder (Hard, struggling, idk how but it is)
 
 <hr>
-<p><strong>Baseball is the best sport, I don't like this MLB lockout. Jesus is king, changing my life. I have 8 backgrounds in my family. I should have made this look nicer lol.</strong></p>
+<p>
+  <strong>
+  Baseball is the best sport, I don't like this MLB lockout.
+    
+  Jesus is king, today is his b-day.
+  
+  I have 9 backgrounds in my family.
+  
+  I should have made this look nicer lol.
+  
+  </strong>
+</p>
