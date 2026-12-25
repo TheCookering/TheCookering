@@ -1,5 +1,5 @@
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Nunito&weight=800&size=29&duration=2700&pause=250&color=FF0000&width=435&lines=Hi!+I+am+TheCookering!;Here+are+some+things+I+made!)](https://git.io/typing-svg) [![My Skills](https://skillicons.dev/icons?i=js,html,css,java,wasm,python)](https://skillicons.dev)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Nunito&weight=800&size=29&duration=2700&pause=250&color=FF0000&width=435&lines=Hi!+I+am+TheCookering!;Here+are+some+things+I+made!)](https://git.io/typing-svg) [![My Skills](https://skillicons.dev/icons?i=js,html,css,java,wasm,python,typescript,bash,nodejs&theme=light)](https://github.com/TheCookering)
 <hr>
 
 <h2>Crap I Made Right Now.</h2>
