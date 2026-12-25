@@ -8,7 +8,7 @@
 - [**EaglercraftNOA**](https://eaglernoa.github.io)
 - [**EaglercraftNOA Discord**](https://discord.gg/FuPQzWknnG)
 # **iProxy**
-- [**iProxy**](https://jingley.s3.us-east-2.amazonaws.com/index.html)
+- [**iProxy Browser**](https://jingley.s3.us-east-2.amazonaws.com/index.html)
 - [**iProxy Discord**](https://discord.gg/XhmxdptCm2)
   
 # **Mellow Workshop Projects**
