@@ -32,7 +32,7 @@
   <strong>
   Baseball is the best sport, I don't like this MLB lockout.
     
-  Jesus is king, today is his b-day.
+  Jesus is king.
   
   I have 9 backgrounds in my family.
   
