@@ -22,10 +22,7 @@
 - [**Calculator**](https://yubzs.github.io/calc)
 <h3>Upcoming Projects</h3>
 
-- Pava Merger; Tool that turns Python and Java files into HTML, CSS, and JS (Going Well)
 - Yappler AI; Simple AI I am trying to build (Okay)
-- Song Hunter; Song Finder (Hard, struggling, idk how but it is)
-- 
 
 <hr>
 <p>
