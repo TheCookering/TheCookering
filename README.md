@@ -1,16 +1,14 @@
- [![My Skills](https://skillicons.dev/icons?i=js,html,css,java,wasm,python,typescript,bash,nodejs&theme=light)](https://github.com/TheCookering)
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,java,wasm,python,typescript,bash,gradle,nodejs&theme=light)](https://github.com/TheCookering)
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Nunito&weight=800&size=29&duration=2700&pause=250&color=FF0000&width=435&lines=Hi!+I+am+TheCookering!;Here+are+some+things+I+made!)](https://git.io/typing-svg)
 <hr>
 
-# **EaglercraftNOA**
+# **EaglercraftNOA/Eaglercraft Projects**
 - [**EaglercraftNOA**](https://eaglernoa.github.io)
 - [**EaglercraftNOA Discord**](https://discord.gg/FuPQzWknnG)
-# **iProxy**
+# **iProxy/School Bypassing Projects**
 - [**iProxy Browser**](https://jingley.s3.us-east-2.amazonaws.com/index.html)
 - [**iProxy Discord**](https://discord.gg/XhmxdptCm2)
-  
 # **Mellow Workshop Projects**
-
 - [**IP Logger**](https://yubzs.github.io/ip-logger)
 - [**WebScreens**](https://yubzs.github.io/webscreens)
 - [**Username Generator**](https://yubzs.github.io/user-gen)
@@ -18,10 +16,9 @@
 - [**HTML ⇄ Base64**](https://yubzs.github.io/h-b64)
 - [**Randomahhchat**](https://yubzs.github.io/rac)
 - [**Calculator**](https://yubzs.github.io/calc)
-<h3>Upcoming Projects</h3>
-
+# **Upcoming Projects**
+- Eaglercraft 1.11.2; Turning Minecraft 1.11.2, a Java game, into JavaScript using TeaVM (Nearly done)
 - Yappler AI; Simple AI I am trying to build (Okay)
-
 <hr>
 <p>
   <strong>
