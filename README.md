@@ -1,4 +1,4 @@
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,java,wasm,python,typescript,bash,gradle,c++,nodejs&theme=light)](https://github.com/tandpfun/skill-icons)
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,java,wasm,python,typescript,bash,gradle,cpp,nodejs&theme=light)](https://github.com/tandpfun/skill-icons)
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Nunito&weight=800&size=29&duration=2700&pause=250&color=FF0000&width=435&lines=Hi!+I+am+TheCookering!;Here+are+some+things+I+made!)](https://git.io/typing-svg)
 <hr>
 
