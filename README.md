@@ -17,7 +17,9 @@
 - [**Randomahhchat**](https://yubzs.github.io/rac)
 - [**Calculator**](https://yubzs.github.io/calc)
 # **Upcoming Projects**
+- Eaglercraft 1.17.1; Turning Minecraft 1.17.1, a Java game, into JavaScript using TeaVM (Just Began)
 - Eaglercraft 1.11.2; Turning Minecraft 1.11.2, a Java game, into JavaScript using TeaVM (Nearly done)
+- Eaglercraft 1.3.2; Turning Minecraft 1.3.2, a Java game, into JavaScript using TeaVM (Began)
 - Yappler AI; Simple AI I am trying to build (Okay)
 <hr>
 <p>
